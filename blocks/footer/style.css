@@ -1,0 +1,174 @@
+.acf-wizard-footer {
+    background: linear-gradient(180deg, var(--color-dark) 0%, #0a0f1e 100%);
+    color: var(--color-gray-300);
+    margin-top: 0;
+}
+
+.acf-wizard-footer-main {
+    padding: var(--space-20) 0 var(--space-12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.acf-wizard-footer-container {
+    max-width: var(--container-max-width);
+    margin: 0 auto;
+    padding: 0 var(--container-padding);
+}
+
+.acf-wizard-footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: var(--space-12);
+}
+
+.acf-wizard-footer-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.acf-wizard-footer-logo {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-extrabold);
+    color: var(--color-white);
+    margin-bottom: var(--space-4);
+    background: linear-gradient(135deg, var(--color-white) 0%, var(--color-gray-300) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.acf-wizard-footer-tagline {
+    font-size: var(--font-size-base);
+    color: var(--color-gray-400);
+    line-height: var(--line-height-relaxed);
+    margin-bottom: var(--space-6);
+    max-width: 280px;
+}
+
+.acf-wizard-footer-social {
+    display: flex;
+    gap: var(--space-3);
+}
+
+.acf-wizard-footer-social-link {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-md);
+    color: var(--color-gray-400);
+    transition: all var(--transition-base);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.acf-wizard-footer-social-link:hover {
+    background: var(--color-primary);
+    color: var(--color-white);
+    transform: translateY(-2px);
+    border-color: var(--color-primary);
+}
+
+.acf-wizard-footer-heading {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-white);
+    margin-bottom: var(--space-5);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.acf-wizard-footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.acf-wizard-footer-links a {
+    color: var(--color-gray-400);
+    text-decoration: none;
+    font-size: var(--font-size-base);
+    transition: all var(--transition-base);
+    display: inline-block;
+}
+
+.acf-wizard-footer-links a:hover {
+    color: var(--color-white);
+    transform: translateX(4px);
+}
+
+.acf-wizard-footer-bottom {
+    padding: var(--space-8) 0;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.acf-wizard-footer-bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+}
+
+.acf-wizard-footer-copyright {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-500);
+    margin: 0;
+}
+
+.acf-wizard-footer-legal {
+    display: flex;
+    gap: var(--space-6);
+}
+
+.acf-wizard-footer-legal a {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-500);
+    text-decoration: none;
+    transition: color var(--transition-base);
+}
+
+.acf-wizard-footer-legal a:hover {
+    color: var(--color-white);
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+    .acf-wizard-footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-8);
+    }
+
+    .acf-wizard-footer-column:first-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 640px) {
+    .acf-wizard-footer-main {
+        padding: var(--space-16) 0 var(--space-10);
+    }
+
+    .acf-wizard-footer-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-8);
+    }
+
+    .acf-wizard-footer-column:first-child {
+        grid-column: 1;
+    }
+
+    .acf-wizard-footer-bottom-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .acf-wizard-footer-legal {
+        flex-direction: column;
+        gap: var(--space-3);
+    }
+}

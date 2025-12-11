@@ -1,0 +1,197 @@
+/**
+ * Experience Timeline Block Styles
+ */
+
+.acf-wizard-experience-timeline {
+    padding: var(--space-20) 0;
+    background-color: var(--color-white);
+}
+
+.acf-wizard-experience-timeline-heading {
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-dark);
+    text-align: center;
+    margin-bottom: var(--space-16);
+}
+
+.acf-wizard-experience-timeline-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.acf-wizard-experience-timeline-item {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: var(--space-8);
+    margin-bottom: var(--space-12);
+    position: relative;
+}
+
+.acf-wizard-experience-timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+/* Timeline Connector */
+.acf-wizard-experience-timeline-connector {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.acf-wizard-experience-timeline-dot {
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    border-radius: 50%;
+    border: 4px solid var(--color-white);
+    box-shadow: 0 0 0 4px var(--color-primary-light);
+    z-index: 2;
+    flex-shrink: 0;
+}
+
+.acf-wizard-experience-timeline-line {
+    width: 2px;
+    flex-grow: 1;
+    background: linear-gradient(180deg, var(--color-primary) 0%, var(--color-gray-300) 100%);
+    margin-top: var(--space-2);
+}
+
+/* Content */
+.acf-wizard-experience-timeline-content {
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-300);
+    border-radius: var(--radius-xl);
+    padding: var(--space-8);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+}
+
+.acf-wizard-experience-timeline-content:hover {
+    box-shadow: var(--shadow-xl);
+    transform: translateY(-2px);
+    border-color: var(--color-primary-light);
+}
+
+.acf-wizard-experience-timeline-header {
+    display: flex;
+    gap: var(--space-6);
+    margin-bottom: var(--space-6);
+}
+
+.acf-wizard-experience-timeline-logo {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: var(--color-gray-100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.acf-wizard-experience-timeline-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.acf-wizard-experience-timeline-meta {
+    flex-grow: 1;
+}
+
+.acf-wizard-experience-timeline-title {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-dark);
+    margin: 0 0 var(--space-2) 0;
+    line-height: var(--line-height-tight);
+}
+
+.acf-wizard-experience-timeline-company {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-primary);
+    margin: 0 0 var(--space-1) 0;
+}
+
+.acf-wizard-experience-timeline-dates {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-600);
+    margin: 0;
+}
+
+.acf-wizard-experience-timeline-description {
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-relaxed);
+    color: var(--color-gray-700);
+    margin-bottom: var(--space-6);
+}
+
+.acf-wizard-experience-timeline-description ul,
+.acf-wizard-experience-timeline-description ol {
+    margin: var(--space-4) 0;
+    padding-left: var(--space-6);
+}
+
+.acf-wizard-experience-timeline-description li {
+    margin-bottom: var(--space-2);
+}
+
+.acf-wizard-experience-timeline-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.acf-wizard-experience-timeline-tech-tag {
+    display: inline-block;
+    padding: var(--space-2) var(--space-4);
+    background: var(--color-primary-light);
+    color: var(--color-primary-dark);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    border-radius: var(--radius-full);
+    transition: all var(--transition-fast);
+}
+
+.acf-wizard-experience-timeline-tech-tag:hover {
+    background: var(--color-primary);
+    color: var(--color-white);
+}
+
+.acf-wizard-experience-timeline-empty {
+    text-align: center;
+    color: var(--color-gray-600);
+    font-style: italic;
+    padding: var(--space-12);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .acf-wizard-experience-timeline-item {
+        grid-template-columns: 30px 1fr;
+        gap: var(--space-4);
+    }
+
+    .acf-wizard-experience-timeline-dot {
+        width: 16px;
+        height: 16px;
+    }
+
+    .acf-wizard-experience-timeline-header {
+        flex-direction: column;
+        gap: var(--space-4);
+    }
+
+    .acf-wizard-experience-timeline-logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .acf-wizard-experience-timeline-content {
+        padding: var(--space-6);
+    }
+}
