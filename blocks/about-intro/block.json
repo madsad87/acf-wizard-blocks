@@ -1,0 +1,27 @@
+{
+    "name": "acf/wizard-about-intro",
+    "title": "Wizard About Intro",
+    "description": "Professional introduction with photo, title, and bio.",
+    "category": "acf-wizard",
+    "icon": "id",
+    "keywords": [
+        "about",
+        "intro",
+        "profile",
+        "bio"
+    ],
+    "acf": {
+        "blockVersion": 3,
+        "renderTemplate": "render.php",
+        "autoInlineEditing": true
+    },
+    "supports": {
+        "align": [
+            "wide",
+            "full"
+        ]
+    },
+    "style": [
+        "file:./style.css"
+    ]
+}

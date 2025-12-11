@@ -1,0 +1,27 @@
+{
+    "name": "acf/wizard-experience-timeline",
+    "title": "Wizard Experience Timeline",
+    "description": "Display career history in a visual timeline.",
+    "category": "acf-wizard",
+    "icon": "list-view",
+    "keywords": [
+        "experience",
+        "timeline",
+        "career",
+        "resume"
+    ],
+    "acf": {
+        "blockVersion": 3,
+        "renderTemplate": "render.php",
+        "autoInlineEditing": true
+    },
+    "supports": {
+        "align": [
+            "wide",
+            "full"
+        ]
+    },
+    "style": [
+        "file:./style.css"
+    ]
+}

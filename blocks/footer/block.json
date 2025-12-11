@@ -1,0 +1,25 @@
+{
+    "name": "acf/wizard-footer",
+    "title": "Wizard Footer",
+    "description": "Professional footer with links and social media.",
+    "category": "acf-wizard",
+    "icon": "admin-page",
+    "keywords": [
+        "footer",
+        "links",
+        "social"
+    ],
+    "acf": {
+        "blockVersion": 3,
+        "renderTemplate": "render.php",
+        "autoInlineEditing": true
+    },
+    "supports": {
+        "align": [
+            "full"
+        ]
+    },
+    "style": [
+        "file:./style.css"
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "name": "acf/wizard-testimonials",
+    "title": "Wizard Testimonials",
+    "description": "Display customer testimonials.",
+    "category": "acf-wizard",
+    "icon": "format-quote",
+    "keywords": [
+        "testimonials",
+        "reviews",
+        "quotes"
+    ],
+    "acf": {
+        "blockVersion": 3,
+        "renderTemplate": "render.php",
+        "autoInlineEditing": true
+    },
+    "supports": {
+        "align": [
+            "wide",
+            "full"
+        ]
+    },
+    "style": [
+        "file:./style.css"
+    ]
+}

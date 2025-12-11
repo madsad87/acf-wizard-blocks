@@ -1,0 +1,17 @@
+{
+  "name": "acf/wizard-hero",
+  "title": "Wizard Hero",
+  "description": "A modern full-width hero section with background image and CTA.",
+  "category": "acf-wizard",
+  "icon": "cover-image",
+  "keywords": ["hero", "banner", "cover"],
+  "acf": {
+    "blockVersion": 3,
+    "renderTemplate": "render.php",
+    "autoInlineEditing": true
+  },
+  "supports": {
+    "align": ["full"]
+  },
+  "style": ["file:./style.css"]
+}

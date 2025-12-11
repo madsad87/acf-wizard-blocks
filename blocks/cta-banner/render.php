@@ -31,14 +31,16 @@ if (!$features) {
 <div class="<?php echo esc_attr($className); ?>">
     <div class="acf-wizard-cta-container">
         <?php if ($headline): ?>
-            <h2 class="acf-wizard-cta-headline"><?php echo esc_html($headline); ?></h2>
+            <h2 class="acf-wizard-cta-headline" <?php echo acf_inline_text_editing_attrs('headline'); ?>>
+                <?php echo esc_html($headline); ?></h2>
         <?php endif; ?>
 
-        <p class="acf-wizard-cta-subtext"><?php echo esc_html($subtext); ?></p>
+        <p class="acf-wizard-cta-subtext" <?php echo acf_inline_text_editing_attrs('subtext'); ?>>
+            <?php echo esc_html($subtext); ?></p>
 
         <?php if ($button_text && $button_link): ?>
             <a href="<?php echo esc_url($button_link); ?>" class="acf-wizard-cta-button">
-                <?php echo esc_html($button_text); ?>
+                <span <?php echo acf_inline_text_editing_attrs('button_text'); ?>><?php echo esc_html($button_text); ?></span>
             </a>
         <?php endif; ?>
 

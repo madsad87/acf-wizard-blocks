@@ -1,0 +1,25 @@
+{
+    "name": "acf/wizard-header",
+    "title": "Wizard Header",
+    "description": "Professional header with navigation and CTA.",
+    "category": "acf-wizard",
+    "icon": "admin-site-alt3",
+    "keywords": [
+        "header",
+        "navigation",
+        "menu"
+    ],
+    "acf": {
+        "blockVersion": 3,
+        "renderTemplate": "render.php",
+        "autoInlineEditing": true
+    },
+    "supports": {
+        "align": [
+            "full"
+        ]
+    },
+    "style": [
+        "file:./style.css"
+    ]
+}

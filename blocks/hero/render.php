@@ -24,12 +24,14 @@ if (!empty($block['align'])) {
 }
 ?>
 
-<div class="<?php echo esc_attr($className); ?>" style="<?php echo esc_attr($bg_style); ?>">
+<div class="<?php echo esc_attr($className); ?>" style="<?php echo esc_attr($bg_style); ?>" <?php echo acf_inline_toolbar_editing_attrs(['background_image']); ?>>
     <div class="acf-wizard-hero-content">
-        <h1 class="acf-wizard-hero-headline"><?php echo esc_html($headline); ?></h1>
-        <p class="acf-wizard-hero-subheadline"><?php echo esc_html($subheadline); ?></p>
+        <h1 class="acf-wizard-hero-headline" <?php echo acf_inline_text_editing_attrs('headline'); ?>>
+            <?php echo esc_html($headline); ?></h1>
+        <p class="acf-wizard-hero-subheadline" <?php echo acf_inline_text_editing_attrs('subheadline'); ?>>
+            <?php echo esc_html($subheadline); ?></p>
         <a href="<?php echo esc_url($cta_link); ?>" class="acf-wizard-hero-cta">
-            <?php echo esc_html($cta_text); ?>
+            <span <?php echo acf_inline_text_editing_attrs('cta_text'); ?>><?php echo esc_html($cta_text); ?></span>
         </a>
     </div>
 </div>

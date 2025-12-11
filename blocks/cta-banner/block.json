@@ -1,0 +1,25 @@
+{
+    "name": "acf/wizard-cta-banner",
+    "title": "Wizard CTA Banner",
+    "description": "A bold call-to-action banner.",
+    "category": "acf-wizard",
+    "icon": "megaphone",
+    "keywords": [
+        "cta",
+        "call to action",
+        "banner"
+    ],
+    "acf": {
+        "blockVersion": 3,
+        "renderTemplate": "render.php",
+        "autoInlineEditing": true
+    },
+    "supports": {
+        "align": [
+            "full"
+        ]
+    },
+    "style": [
+        "file:./style.css"
+    ]
+}

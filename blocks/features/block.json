@@ -1,0 +1,26 @@
+{
+    "name": "acf/wizard-features",
+    "title": "Wizard Features",
+    "description": "Display features in a responsive grid.",
+    "category": "acf-wizard",
+    "icon": "grid-view",
+    "keywords": [
+        "features",
+        "grid",
+        "services"
+    ],
+    "acf": {
+        "blockVersion": 3,
+        "renderTemplate": "render.php",
+        "autoInlineEditing": true
+    },
+    "supports": {
+        "align": [
+            "wide",
+            "full"
+        ]
+    },
+    "style": [
+        "file:./style.css"
+    ]
+}
