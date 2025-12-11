@@ -28,13 +28,11 @@ if (!empty($block['align'])) {
                         <?php if ($icon): ?>
                             <div class="acf-wizard-feature-icon-wrapper">
                                 <img src="<?php echo esc_url($icon); ?>" alt="<?php echo esc_attr($title); ?>"
-                                    class="acf-wizard-feature-icon" <?php echo acf_inline_toolbar_editing_attrs(['icon']); ?>>
+                                    class="acf-wizard-feature-icon">
                             </div>
                         <?php endif; ?>
-                        <h3 class="acf-wizard-feature-title" <?php echo acf_inline_text_editing_attrs('title'); ?>>
-                            <?php echo esc_html($title); ?></h3>
-                        <p class="acf-wizard-feature-description" <?php echo acf_inline_text_editing_attrs('description'); ?>>
-                            <?php echo esc_html($desc); ?></p>
+                        <h3 class="acf-wizard-feature-title"><?php echo esc_html($title); ?></h3>
+                        <p class="acf-wizard-feature-description"><?php echo esc_html($desc); ?></p>
                     </div>
                     <?php
                 endwhile;

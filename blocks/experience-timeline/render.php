@@ -36,20 +36,20 @@ if (!empty($block['className'])) {
                                 <?php if (!empty($experience['company_logo'])): ?>
                                     <div class="acf-wizard-experience-timeline-logo">
                                         <img src="<?php echo esc_url($experience['company_logo']['url']); ?>"
-                                            alt="<?php echo esc_attr($experience['company_name']); ?>" <?php echo acf_inline_toolbar_editing_attrs(['company_logo']); ?> />
+                                            alt="<?php echo esc_attr($experience['company_name']); ?>" />
                                     </div>
                                 <?php endif; ?>
 
                                 <div class="acf-wizard-experience-timeline-meta">
-                                    <h3 class="acf-wizard-experience-timeline-title" <?php echo acf_inline_text_editing_attrs('job_title'); ?>>
+                                    <h3 class="acf-wizard-experience-timeline-title">
                                         <?php echo esc_html($experience['job_title']); ?>
                                     </h3>
-                                    <p class="acf-wizard-experience-timeline-company" <?php echo acf_inline_text_editing_attrs('company_name'); ?>>
+                                    <p class="acf-wizard-experience-timeline-company">
                                         <?php echo esc_html($experience['company_name']); ?>
                                     </p>
                                     <p class="acf-wizard-experience-timeline-dates">
-                                        <span <?php echo acf_inline_text_editing_attrs('start_date'); ?>><?php echo esc_html($experience['start_date']); ?></span> -
-                                        <span <?php echo acf_inline_text_editing_attrs('end_date'); ?>><?php echo esc_html($experience['end_date'] ?: 'Present'); ?></span>
+                                        <?php echo esc_html($experience['start_date']); ?> -
+                                        <?php echo esc_html($experience['end_date'] ?: 'Present'); ?>
                                     </p>
                                 </div>
                             </div>
@@ -63,7 +63,7 @@ if (!empty($block['className'])) {
 
                             <!-- Technologies -->
                             <?php if (!empty($experience['technologies'])): ?>
-                                <div class="acf-wizard-experience-timeline-technologies" <?php echo acf_inline_text_editing_attrs('technologies'); ?>>
+                                <div class="acf-wizard-experience-timeline-technologies">
                                     <?php
                                     $techs = array_map('trim', explode(',', $experience['technologies']));
                                     foreach ($techs as $tech):

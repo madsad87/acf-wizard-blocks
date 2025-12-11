@@ -31,15 +31,15 @@ if (!empty($block['align'])) {
                     ?>
                     <div class="acf-wizard-testimonial-card">
                         <div class="acf-wizard-testimonial-stars"></div>
-                        <p class="acf-wizard-testimonial-quote" <?php echo acf_inline_text_editing_attrs('quote'); ?>><?php echo esc_html($quote); ?></p>
+                        <p class="acf-wizard-testimonial-quote"><?php echo esc_html($quote); ?></p>
                         <div class="acf-wizard-testimonial-author-wrapper">
                             <?php if ($avatar): ?>
                                 <img src="<?php echo esc_url($avatar); ?>" alt="<?php echo esc_attr($author); ?>"
-                                    class="acf-wizard-testimonial-avatar" <?php echo acf_inline_toolbar_editing_attrs(['avatar']); ?>>
+                                    class="acf-wizard-testimonial-avatar">
                             <?php endif; ?>
                             <div class="acf-wizard-testimonial-author-info">
-                                <div class="acf-wizard-testimonial-author" <?php echo acf_inline_text_editing_attrs('author'); ?>><?php echo esc_html($author); ?></div>
-                                <div class="acf-wizard-testimonial-role" <?php echo acf_inline_text_editing_attrs('role'); ?>><?php echo esc_html($role); ?></div>
+                                <div class="acf-wizard-testimonial-author"><?php echo esc_html($author); ?></div>
+                                <div class="acf-wizard-testimonial-role"><?php echo esc_html($role); ?></div>
                             </div>
                         </div>
                     </div>

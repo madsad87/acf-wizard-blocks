@@ -37,7 +37,8 @@ if (!$profile_image) {
             <!-- Text Content -->
             <div class="acf-wizard-about-intro-text">
                 <h2 class="acf-wizard-about-intro-name" <?php echo acf_inline_text_editing_attrs('name'); ?>>
-                    <?php echo esc_html($name); ?></h2>
+                    <?php echo esc_html($name); ?>
+                </h2>
                 <p class="acf-wizard-about-intro-title" <?php echo acf_inline_text_editing_attrs('professional_title'); ?>><?php echo esc_html($title); ?></p>
 
                 <div class="acf-wizard-about-intro-bio">
@@ -45,14 +46,14 @@ if (!$profile_image) {
                 </div>
 
                 <!-- Stats -->
-                <?php if ($stats): ?>
+                <?php if ($stats && is_array($stats)): ?>
                     <div class="acf-wizard-about-intro-stats">
                         <?php foreach ($stats as $stat): ?>
                             <div class="acf-wizard-about-intro-stat">
-                                <span class="acf-wizard-about-intro-stat-value" <?php echo acf_inline_text_editing_attrs('value'); ?>>
+                                <span class="acf-wizard-about-intro-stat-value">
                                     <?php echo esc_html($stat['value']); ?>
                                 </span>
-                                <span class="acf-wizard-about-intro-stat-label" <?php echo acf_inline_text_editing_attrs('label'); ?>>
+                                <span class="acf-wizard-about-intro-stat-label">
                                     <?php echo esc_html($stat['label']); ?>
                                 </span>
                             </div>
